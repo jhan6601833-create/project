@@ -1,0 +1,5 @@
+spring:
+  application:
+    name: miniapp-bff-admin-service
+server:
+  port: 8081
