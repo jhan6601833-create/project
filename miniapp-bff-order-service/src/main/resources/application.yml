@@ -3,3 +3,9 @@ spring:
     name: miniapp-bff-order-service
 server:
   port: 8083
+
+bff:
+  downstream:
+    passport-base-url: http://passport-service
+    order-center-base-url: http://order-center-service
+    payment-base-url: http://payment-service
